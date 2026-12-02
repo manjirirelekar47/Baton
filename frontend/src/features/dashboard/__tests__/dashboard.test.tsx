@@ -55,13 +55,13 @@ describe("DashboardPage", () => {
 });
 
 describe("LoginPage", () => {
-  it("renders Baton branding and sign-in controls", () => {
+  it("renders Kairo branding and sign-in controls", () => {
     renderWithProviders(<LoginPage />);
 
     expect(screen.getByText(/Every Handover/i)).toBeInTheDocument();
     expect(screen.getByText(/Capture. Verify. Transfer./i)).toBeInTheDocument();
     expect(screen.getByText("Welcome Back!")).toBeInTheDocument();
     expect(screen.getByText("Select Demo Persona")).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /Sign In to Baton/i })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Sign In to Kairo/i })).toBeInTheDocument();
   });
 });

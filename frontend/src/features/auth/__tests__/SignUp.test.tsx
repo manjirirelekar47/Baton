@@ -64,7 +64,7 @@ describe("Supabase sign-in page", () => {
     fireEvent.change(screen.getByLabelText("Password"), {
       target: { value: "incorrect-password" },
     });
-    fireEvent.click(screen.getByRole("button", { name: /sign in to baton/i }));
+    fireEvent.click(screen.getByRole("button", { name: /sign in to kairo/i }));
 
     expect(await screen.findByText("Invalid login credentials")).toBeInTheDocument();
     expect(signInWithPassword).toHaveBeenCalledWith({
@@ -303,7 +303,7 @@ describe("Supabase sign-in page", () => {
     fireEvent.change(screen.getByLabelText("Password"), { target: { value: "SecretPass123!" } });
 
     await act(async () => {
-      fireEvent.click(screen.getByRole("button", { name: /sign in to baton/i }));
+      fireEvent.click(screen.getByRole("button", { name: /sign in to kairo/i }));
     });
 
     await waitFor(() => {

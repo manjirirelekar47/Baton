@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://baton-pearl.vercel.app/">
-  <img src="frontend/public/baton-logo.png" alt="Baton Logo" width="100" height="100" style="border-radius: 20px;" />
+  <img src="frontend/public/kairo-icon.png" alt="Kairo Logo" width="100" height="100" style="border-radius: 20px;" />
 </a>
 
-# Baton
+# Kairo
 
-### _Every Handover with Proof. Capture. Verify. Transfer._
+### _Every handover claim comes with proof. Capture. Verify. Transfer._
 
 [![Live Demo](https://img.shields.io/badge/Live-Deployment-success?style=for-the-badge&logo=vercel)](https://baton-pearl.vercel.app/)
 [![API Backend](https://img.shields.io/badge/API-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://baton-dw2j.onrender.com/docs)
@@ -28,7 +28,7 @@
 [![CI Status](https://img.shields.io/badge/CI-Passing-brightgreen?style=flat-square&logo=githubactions)](https://github.com/manjirirelekar47/Baton/actions)
 
 <p align="center">
-  <b>Baton</b> is an enterprise-grade knowledge continuity and engineering handover engine engineered to eliminate institutional brain drain when critical engineering talent transitions between teams or companies.<br />
+  <b>Kairo</b> is an enterprise-grade knowledge continuity and engineering handover engine engineered to eliminate institutional brain drain when critical engineering talent transitions between teams or companies.<br />
   Transform scattered project records, Git commits, Jira boards, and architectural PDFs into a cryptographically verified, permission-aware <b>Claim Ledger</b> with automated Day-1/Week-1/Month-1 onboarding roadmaps.
 </p>
 
@@ -49,7 +49,7 @@
 
 ### 👥 Team Contributions Across the Whole Project
 
-> **Four owners, one product: every area of Baton has a clear owner and a shared quality bar.**
+> **Four owners, one product: every area of Kairo has a clear owner and a shared quality bar.**
 
 <table width="100%">
   <tr>
@@ -123,7 +123,7 @@
 
 <p align="center">
   <b>One owner per area &bull; PR review on every change &bull; Everyone owns their own tests</b><br/>
-  <sub><i>Baton | Team Modak_v21</i></sub>
+  <sub><i>Kairo | Team Modak_v21</i></sub>
 </p>
 
 ---
@@ -139,7 +139,7 @@
   - [📋 Approval Checklist & Disagreement Resolver](#-approval-checklist--disagreement-resolver)
   - [🔒 L1–L4 Multi-Tiered Least-Privilege Access Control](#-l1l4-multi-tiered-least-privilege-access-control)
   - [🗺️ Role-Specific Onboarding Roadmaps](#️-role-specific-onboarding-roadmaps)
-  - [💬 Ask Baton Grounded Knowledge Q&A](#-ask-baton-grounded-knowledge-qa)
+  - [💬 Ask Kairo Grounded Knowledge Q&A](#-ask-kairo-grounded-knowledge-qa)
   - [🔍 Cryptographic Drift & Change Alert Engine](#-cryptographic-drift--change-alert-engine)
   - [📜 Tamper-Evident Append-Only Audit Trail](#-tamper-evident-append-only-audit-trail)
   - [🎨 Dual-Theme Parity (Cinematic Dark & Clean Light)](#-dual-theme-parity)
@@ -164,7 +164,7 @@
 
 When a critical engineering lead or staff architect departs a team, undocumented architectural decisions, tribal knowledge, and critical single-owner dependencies walk out the door with them.
 
-**Baton** eliminates engineering continuity risk forever. By ingesting, cross-referencing, and cryptographically linking claims directly to verbatim sources across Jira, GitHub, Slack, and architectural documentation, Baton reconstructs an immutable, permission-aware project state. Every fact is backed by evidence, verified through human approval workflows, and transformed into role-specific Day-1, Week-1, and Month-1 transition roadmaps for incoming teams.
+**Kairo** eliminates engineering continuity risk forever. By ingesting, cross-referencing, and cryptographically linking claims directly to verbatim sources across Jira, GitHub, Slack, and architectural documentation, Kairo reconstructs an immutable, permission-aware project state. Every fact is backed by evidence, verified through human approval workflows, and transformed into role-specific Day-1, Week-1, and Month-1 transition roadmaps for incoming teams.
 
 ---
 
@@ -213,13 +213,13 @@ When a critical engineering lead or staff architect departs a team, undocumented
   - **Month 1**: Module ownership transfer, architectural roadmap stewardship, and key milestone delivery.
 - **Interactive Checklist**: Incoming engineers can track progress (`not_started`, `in_progress`, `blocked`, `completed`) with timestamped notes.
 
-### 💬 Ask Baton Grounded Knowledge Q&A
+### 💬 Ask Kairo Grounded Knowledge Q&A
 - **Strictly Grounded Retrieval**: Answers natural language questions using only the verified facts from the latest approved handover snapshot.
 - **Verbatim Evidence Citations**: Every answer provides direct quote chips opening the `SourceDrawer` with highlighted citations. Abstains if no verified claims match the query.
 
 ### 🔍 Cryptographic Drift & Change Alert Engine
 - **Deterministic Chunk Hashes**: Chunks are sorted by `(event_time, char_start, chunk_id)` to ensure identical chunk sets produce identical SHA-256 hashes.
-- **Drift Detection**: When a source is re-imported with the same name, Baton compares chunk hashes against the baseline, generating a change alert (`changed · 134 -> 138 chunks`) if content drifted.
+- **Drift Detection**: When a source is re-imported with the same name, Kairo compares chunk hashes against the baseline, generating a change alert (`changed · 134 -> 138 chunks`) if content drifted.
 - **Deduplication**: Re-uploading an identical file updates metadata in place without creating duplicate inventory rows or false drift alerts.
 
 ### 📜 Tamper-Evident Append-Only Audit Trail
@@ -241,7 +241,7 @@ When a critical engineering lead or staff architect departs a team, undocumented
 | 🕸️ **Cytoscape Knowledge Graph** | Interactive multi-entity relationship graph with custom cluster colors and layout controls. | High-performance HTML5 Canvas / Cytoscape.js engine with typed semantic edges. |
 | 📋 **Disagreement Resolver** | Side-by-side claim comparison with conflicting source quotes and heuristic recommendations. | Approver choice arbitration with mandatory explanation note on uncertainty acceptance. |
 | 🗺️ **Day-1/Week-1/Month-1 Roadmaps** | Progressive onboarding roadmaps with interactive task completion checkboxes. | Generated dynamically from verified ownership, dependency, and runbook claims. |
-| 💬 **Ask Baton Q&A** | Grounded chatbot answering queries with direct citation chips. | Retrieval-augmented answering constrained strictly to the latest approved snapshot. |
+| 💬 **Ask Kairo Q&A** | Grounded chatbot answering queries with direct citation chips. | Retrieval-augmented answering constrained strictly to the latest approved snapshot. |
 | 🔒 **Least-Privilege RBAC** | Role-aware navigation, views, and masked claim cards across L1–L4 clearance tiers. | Central security middleware enforcing tenant isolation and role permissions. |
 | 📜 **Tamper-Evident Audit Trail** | Chronological audit log viewer with dynamic pluralization and SHA-256 integrity indicator. | Append-only database event table with actor attribution and canonical snapshot hashing. |
 
@@ -268,11 +268,11 @@ When a critical engineering lead or staff architect departs a team, undocumented
 
 ## 🏗️ System Architecture
 
-Baton enforces strict domain separation, contract-driven APIs, and isolated module slices:
+Kairo enforces strict domain separation, contract-driven APIs, and isolated module slices:
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                                  BATON WEB CLIENT                                      │
+│                                  KAIRO WEB CLIENT                                      │
 │                                (React 18 + Vite SPA)                                   │
 │  ┌───────────────────────┐  ┌───────────────────────┐  ┌────────────────────────────┐  │
 │  │   Sources & Sync      │  │  Claim Ledger & Graph │  │ Review Queue & Disagreements│  │
@@ -284,7 +284,7 @@ Baton enforces strict domain separation, contract-driven APIs, and isolated modu
 │  │   Risk Radar & Commits│  │  Handover Roadmaps    │  │  Access Control & Telemetry│  │
 │  │  - Bus Factor (100%)  │  │  - Day-1/Week-1/Month-1│  │  - L1–L4 Clearance Matrix  │  │
 │  │  - Commit Activity    │  │  - Exportable Markdown│  │  - Tamper-Evident Audit    │  │
-│  │  - Blocked Tasks      │  │  - Ask Baton (Q&A)    │  │  - System Health Telemetry │  │
+│  │  - Blocked Tasks      │  │  - Ask Kairo (Q&A)    │  │  - System Health Telemetry │  │
 │  └───────────────────────┘  └───────────────────────┘  └────────────────────────────┘  │
 └───────────────────────────────────────────┬────────────────────────────────────────────┘
                                             │ HTTP / JSON (JWT + X-Project-Id)
@@ -344,7 +344,7 @@ frontend/src/
     ├── audit/                 # Append-only audit logs with SHA-256 verification indicator
     ├── dashboard/             # Project state overview, KPI metrics, mini knowledge graph
     ├── graph/                 # Interactive Cytoscape.js 2D relationship explorer
-    ├── handover/              # Transition package reader, Day-1/Week-1/Month-1 checklist, Ask Baton
+    ├── handover/              # Transition package reader, Day-1/Week-1/Month-1 checklist, Ask Kairo
     ├── ledger/                # Claim Ledger, honesty status filtering, SourceDrawer citations
     ├── review/                # Review Queue, Disagreement resolver, Gap Interview, Snapshot approval
     ├── risk/                  # Bus-factor meter, single-owner modules, commit/PR timeline
@@ -380,7 +380,7 @@ backend/app/
 
 ## 🔐 Role-Based Access Control (RBAC) Matrix
 
-Baton enforces strict least-privilege visibility and action permissions across 4 defined roles:
+Kairo enforces strict least-privilege visibility and action permissions across 4 defined roles:
 
 | Action / Capability | Approver | Incoming Maintainer | Contributor | Departing Leaver |
 | :--- | :---: | :---: | :---: | :---: |
@@ -392,7 +392,7 @@ Baton enforces strict least-privilege visibility and action permissions across 4
 | **Resolve Conflicting Claims** | ✅ Yes | ❌ Read-Only | ❌ Read-Only | ❌ Sandboxed |
 | **Approve & Seal Handover Snapshot** | ✅ Yes | ❌ No | ❌ No | ❌ No |
 | **Execute Day-1/Week-1/Month-1 Tasks**| ✅ Yes | ✅ Yes | ❌ No | ❌ No |
-| **Ask Baton Natural Language Q&A** | ✅ Yes | ✅ Yes | ✅ Yes | ❌ Sandboxed |
+| **Ask Kairo Natural Language Q&A** | ✅ Yes | ✅ Yes | ✅ Yes | ❌ Sandboxed |
 | **Participate in Leaver Gap Interview**| ❌ Dispatcher | ❌ No | ❌ No | ✅ Responder |
 
 ---
@@ -407,7 +407,7 @@ Baton enforces strict least-privilege visibility and action permissions across 4
 | `/graph` | **Knowledge Graph** | Fullscreen Cytoscape.js graph linking people, code modules, tasks, claims, and source documents. |
 | `/risk` | **Risk Radar & Timeline** | Bus-factor ownership concentration meter, commit activity timeline with pagination, blocked tasks. |
 | `/review` | **Review Queue** | Handover checklist, approval bar, conflict resolver modal, gap interview question dispatch. |
-| `/handover` | **Handover Package** | Approved transition documents, Day-1/Week-1/Month-1 onboarding roadmaps, Ask Baton Q&A. |
+| `/handover` | **Handover Package** | Approved transition documents, Day-1/Week-1/Month-1 onboarding roadmaps, Ask Kairo Q&A. |
 | `/access` | **Access Control** | L1–L4 clearance matrix, role permissions inspector, dynamic counts of public vs confidential details. |
 | `/audit` | **Audit Logs** | Append-only chronological audit trail with user attribution, timestamps, and SHA-256 verification. |
 | `/settings` | **Project Settings** | Active workspace details, backend telemetry, system health, and demo data reset. |
@@ -505,7 +505,7 @@ docker compose up --build
 
 ## 🧪 Testing & Verification
 
-Baton maintains rigorous test suites across both backend and frontend layers:
+Kairo maintains rigorous test suites across both backend and frontend layers:
 
 ### Run Backend Tests (Pytest)
 ```bash
@@ -594,7 +594,7 @@ VITE_SUPABASE_PUBLISHABLE_KEY=your-supabase-publishable-key
 
 ## 🤝 Contributing
 
-Contributions to Baton are warmly welcomed! Please read our [Contributing Guide](CONTRIBUTING.md) and adhere to our strict architectural invariants:
+Contributions to Kairo are warmly welcomed! Please read our [Contributing Guide](CONTRIBUTING.md) and adhere to our strict architectural invariants:
 1. **Never bypass "Citation or Silence"**: Every claim must link to a verifiable quote chunk.
 2. **Never persist L4 secrets**: Scrub sensitive keys and credentials before chunk storage.
 3. **Preserve tenant isolation**: Always include `project_id` and test for cross-project 404 boundaries.
@@ -611,6 +611,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 **Built with precision for engineering teams that value continuity.**
 
-© 2026 Baton Inc. All rights reserved.
+© 2026 Kairo Inc. All rights reserved.
 
 </div>
