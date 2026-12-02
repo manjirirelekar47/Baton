@@ -1,7 +1,7 @@
 import React from "react";
 import { OptimizedImage } from "@/components/common/OptimizedImage";
 
-const LOGO_ASSET_PATH = "/assets/baton-logo.png";
+const LOGO_ASSET_PATH = "/assets/kairo-icon.png";
 
 export const FallbackHero: React.FC<{ className?: string; isDark?: boolean }> = ({
   className = "",
@@ -22,7 +22,7 @@ export const FallbackHero: React.FC<{ className?: string; isDark?: boolean }> = 
       <div className="absolute top-2 left-6 w-14 h-7 rounded-full bg-white/60 dark:bg-white/30 blur-[2px] rotate-[-25deg] pointer-events-none" />
       <OptimizedImage
         src={LOGO_ASSET_PATH}
-        alt="Baton"
+        alt="Kairo"
         width={144}
         height={144}
         priority

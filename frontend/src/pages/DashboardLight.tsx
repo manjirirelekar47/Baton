@@ -241,7 +241,7 @@ export const DashboardLight: React.FC<{ withLayout?: boolean }> = ({ withLayout 
       )}
 
       {/* ===================================================================
-          1. HERO SECTION ("Welcome to Baton" with 3D Canvas)
+          1. HERO SECTION ("Welcome to Kairo" with 3D Canvas)
          =================================================================== */}
       <section className="relative overflow-hidden rounded-3xl bg-white/90 backdrop-blur-xl border border-slate-200 shadow-xl shadow-slate-200/50 p-6 sm:p-8 lg:p-10 flex flex-col lg:flex-row items-center justify-between gap-8">
         {/* Soft Pastel Ambient Flares */}
@@ -258,7 +258,7 @@ export const DashboardLight: React.FC<{ withLayout?: boolean }> = ({ withLayout 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-slate-900 font-display">
             Welcome to{" "}
             <span className="bg-gradient-to-r from-purple-600 via-indigo-600 to-purple-700 bg-clip-text text-transparent">
-              Baton
+              Kairo
             </span>
           </h1>
 
@@ -345,7 +345,7 @@ export const DashboardLight: React.FC<{ withLayout?: boolean }> = ({ withLayout 
                     Import Handover Data
                   </h2>
                   <p className="text-xs text-slate-500">
-                    Ingest repository docs, designs, and chat histories into Baton.
+                    Ingest repository docs, designs, and chat histories into Kairo.
                   </p>
                 </div>
               </div>

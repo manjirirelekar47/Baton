@@ -38,7 +38,7 @@ _KIND_RANK = {"unblock": 0, "confirm_owner": 1, "next_action": 2}
 BUCKETS = ("day_1", "week_1", "month_1")
 
 RECEIPT_NOTE = "A receipt confirms you received this section. It does not confirm understanding or completed work."
-PLAN_NOTE = "Dates come from the sources. Baton does not predict completion dates."
+PLAN_NOTE = "Dates come from the sources. Kairo does not predict completion dates."
 
 
 def project_evidence(evidence: dict) -> dict:

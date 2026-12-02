@@ -263,8 +263,8 @@ export const InviteMemberModal: React.FC<InviteMemberModalProps> = ({
 
   const getInviteShareMessage = (inv: InvitationItem) => {
     const roleLabel = ROLE_LABELS[inv.role] || inv.role;
-    const origin = typeof window !== "undefined" ? window.location.origin : "https://baton.internal";
-    return `You've been invited to join "${projectName}" on Baton as ${roleLabel}.\nInvitation Code: ${inv.code}\nJoin here: ${origin}/signup`;
+    const origin = typeof window !== "undefined" ? window.location.origin : "https://kairo.internal";
+    return `You've been invited to join "${projectName}" on Kairo as ${roleLabel}.\nInvitation Code: ${inv.code}\nJoin here: ${origin}/signup`;
   };
 
   const filteredInvitations = useMemo(() => {

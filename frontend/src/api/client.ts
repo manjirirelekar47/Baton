@@ -513,11 +513,11 @@ async function request<T>(endpoint: string, options: RequestOptions = {}): Promi
   } catch (err: unknown) {
     clearTimeout(timeoutId);
     if (err instanceof Error && err.name === "AbortError") {
-      throw new ApiError(408, "Request timed out connecting to Baton backend.");
+      throw new ApiError(408, "Request timed out connecting to Kairo backend.");
     }
     throw new ApiError(
       0,
-      "Cannot connect to Baton API. Verify backend is running on " + getApiBaseUrl()
+      "Cannot connect to Kairo API. Verify backend is running on " + getApiBaseUrl()
     );
   } finally {
     clearTimeout(timeoutId);

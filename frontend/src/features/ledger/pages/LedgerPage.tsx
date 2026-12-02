@@ -78,7 +78,7 @@ export function LedgerPage() {
         >
           <span aria-hidden="true" className="text-amber-700 dark:text-amber-400 font-bold text-sm">🔒</span>
           <span>
-            <strong className="text-amber-950 dark:text-amber-300">Access notice:</strong> {hiddenCount} sensitive project detail{hiddenCount > 1 ? "s are" : " is"} hidden based on your team role ({user?.role}). In accordance with Baton's access rules, restricted facts arrive as a count only.
+            <strong className="text-amber-950 dark:text-amber-300">Access notice:</strong> {hiddenCount} sensitive project detail{hiddenCount > 1 ? "s are" : " is"} hidden based on your team role ({user?.role}). In accordance with Kairo's access rules, restricted facts arrive as a count only.
           </span>
         </div>
       )}

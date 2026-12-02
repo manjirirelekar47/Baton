@@ -1,10 +1,10 @@
 /**
  * ThreeHeroNode.tsx
- * Ultra-Stable 3D Knowledge Orb for Baton.
+ * Ultra-Stable 3D Knowledge Orb for Kairo.
  * 
  * Bulletproof Architecture:
  * - Direct Native Three.js implementation (eliminates @react-three/fiber reconciler version conflicts & 'reading S' crashes).
- * - Safe Texture Loading: Uses THREE.TextureLoader with explicit onLoad and onError handlers, falling back to a synthesized Baton logo texture.
+ * - Safe Texture Loading: Uses THREE.TextureLoader with explicit onLoad and onError handlers, falling back to a synthesized Kairo logo texture.
  * - Hardware / WebGL Detection: Instantly renders FallbackHero if WebGL is unavailable or fails context creation.
  * - Smooth Mouse Parallax: Dampened tilt and rotation tracking pointer movements.
  * - Complete Lifecycle Cleanup: Cancels animation frames, removes event listeners, and disposes GPU buffers on unmount.
@@ -19,7 +19,7 @@ interface ThreeHeroNodeProps {
   className?: string;
 }
 
-const LOGO_ASSET_PATH = "/assets/baton-logo.png";
+const LOGO_ASSET_PATH = "/assets/kairo-icon.png";
 
 // ---------------------------------------------------------------------------
 // 0. WebGL Detection & Safety Guards
@@ -144,7 +144,7 @@ function createFallbackLogoTexture(): THREE.CanvasTexture {
     ctx.font = "bold 96px sans-serif";
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    ctx.fillText("B", 128, 132);
+    ctx.fillText("K", 128, 132);
   }
   const tex = new THREE.CanvasTexture(canvas);
   tex.needsUpdate = true;
@@ -250,7 +250,7 @@ const ThreeCanvasView: React.FC<{ isDark: boolean; className?: string }> = ({
 
       // 4. Logo Mesh inside Glass Orb
       const planeWidth = 1.95;
-      const planeHeight = planeWidth / (554 / 388); // ~1.365
+      const planeHeight = planeWidth; // Square 512x512 transparent icon
       const logoGeo = new THREE.PlaneGeometry(planeWidth, planeHeight);
 
       const fallbackTex = createFallbackLogoTexture();
@@ -282,7 +282,7 @@ const ThreeCanvasView: React.FC<{ isDark: boolean; className?: string }> = ({
         () => {
           // Fallback to secondary logo or synthesized texture
           textureLoader.load(
-            "/logo.png",
+            "/kairo-icon.png",
             (subTex) => {
               logoMat.map = subTex;
               logoMat.needsUpdate = true;
@@ -507,7 +507,7 @@ const ThreeCanvasView: React.FC<{ isDark: boolean; className?: string }> = ({
     <div
       ref={containerRef}
       className={`relative w-full h-[280px] sm:h-[320px] lg:h-[360px] flex items-center justify-center overflow-hidden cursor-grab active:cursor-grabbing ${className}`}
-      aria-label="3D Interactive Baton Knowledge Orb"
+      aria-label="3D Interactive Kairo Knowledge Orb"
     >
       {/* Ambient Radial Aura */}
       <div className="absolute inset-0 pointer-events-none opacity-80">

@@ -40,7 +40,7 @@ export function AskPage() {
     try {
       setResult(await api<AskResponse>("/ask", { method: "POST", body: { question: question.trim() } }));
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Baton could not answer this question.");
+      setError(cause instanceof Error ? cause.message : "Kairo could not answer this question.");
     } finally {
       setAsking(false);
     }
@@ -50,8 +50,8 @@ export function AskPage() {
     <main className="mx-auto w-full max-w-4xl space-y-6 pb-12">
       <header>
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-violet-600 dark:text-violet-300">Evidence-backed answers</p>
-        <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">Ask Baton</h1>
-        <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Ask about the handover. Baton searches the latest approved snapshot, shows only claims your role can access, and includes source quotes so you can verify each match.</p>
+        <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">Ask Kairo</h1>
+        <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">Ask about the handover. Kairo searches the latest approved snapshot, shows only claims your role can access, and includes source quotes so you can verify each match.</p>
       </header>
 
       <form onSubmit={submit} className="space-y-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-black/30">
@@ -59,7 +59,7 @@ export function AskPage() {
         <textarea id="ask-question" value={question} onChange={(event) => setQuestion(event.target.value)} maxLength={500} minLength={3} required rows={3} placeholder="Try asking about an owner, decision, dependency, or risk…" className="w-full resize-y rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-100 dark:border-white/15 dark:bg-slate-950 dark:text-white dark:focus:ring-violet-950" />
         <div className="flex flex-wrap items-center justify-between gap-3">
           <span className="text-xs text-slate-500 dark:text-slate-400">{question.length}/500 characters</span>
-          <Button type="submit" disabled={asking || question.trim().length < 3}>{asking ? "Searching approved claims…" : "Ask Baton"}</Button>
+          <Button type="submit" disabled={asking || question.trim().length < 3}>{asking ? "Searching approved claims…" : "Ask Kairo"}</Button>
         </div>
       </form>
 

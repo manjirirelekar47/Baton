@@ -73,24 +73,16 @@ export function LoginPage() {
 
       {/* BEGIN: NavigationBar */}
       <header className="relative z-20 w-full px-6 lg:px-16 pt-8 pb-4 flex items-center justify-between">
-        <Link to="/" aria-label="Baton Home" className="flex items-center gap-3 group focus:outline-none">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-purple-400 flex items-center justify-center shadow-lg shadow-indigo-600/30 group-hover:scale-105 transition-transform duration-200">
-            <svg className="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M5.5 4.5H13C15.4853 4.5 17.5 6.51472 17.5 9C17.5 11.0264 16.1557 12.7383 14.3057 13.2981C16.5928 13.7845 18.25 15.8058 18.25 18.25C18.25 20.8734 16.1234 23 13.5 23H5.5C4.67157 23 4 22.3284 4 21.5V6C4 5.17157 4.67157 4.5 5.5 4.5Z"
-                fill="currentColor"
-                fillOpacity="0.2"
-              ></path>
-              <path
-                clipRule="evenodd"
-                d="M7 6C7 4.89543 7.89543 4 9 4H13.2C15.3539 4 17.1 5.74609 17.1 7.9C17.1 9.47959 16.1601 10.8388 14.8062 11.4554C16.4828 12.0622 17.65 13.6811 17.65 15.58C17.65 18.0211 15.6711 20 13.23 20H9C7.89543 20 7 19.1046 7 18V6ZM10.5 7.5V10.5H13.1C13.9284 10.5 14.6 9.82843 14.6 9C14.6 8.17157 13.9284 7.5 13.1 7.5H10.5ZM10.5 13.5V16.5H13.2C14.056 16.5 14.75 15.806 14.75 14.95C14.75 14.094 14.056 13.4 13.2 13.4H10.5Z"
-                fill="white"
-                fillRule="evenodd"
-              ></path>
-            </svg>
-          </div>
+        <Link to="/" aria-label="Kairo Home" className="flex items-center gap-3 group focus:outline-none">
+          <img
+            src="/kairo-icon.png"
+            alt="Kairo"
+            width={40}
+            height={40}
+            className="w-10 h-10 object-contain group-hover:scale-105 transition-transform duration-200"
+          />
           <span className="text-2xl font-bold tracking-tight text-white font-sans flex items-center">
-            Baton
+            Kairo
           </span>
         </Link>
 
@@ -130,7 +122,7 @@ export function LoginPage() {
                 Capture. Verify. Transfer.
               </p>
               <p className="text-slate-400 text-base sm:text-lg max-w-xl font-normal leading-relaxed">
-                Baton ensures no knowledge walks out the door — with trusted, cited, and actionable insights gathered
+                Kairo ensures no knowledge walks out the door — with trusted, cited, and actionable insights gathered
                 directly from your repositories, pull requests, and chat.
               </p>
             </div>
@@ -344,7 +336,7 @@ export function LoginPage() {
                   className="w-full py-3.5 px-4 rounded-xl text-white font-semibold text-sm shadow-md btn-gradient-primary cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 disabled:opacity-50"
                   type="submit"
                 >
-                  {submitting ? "Signing In..." : "Sign In to Baton"}
+                  {submitting ? "Signing In..." : "Sign In to Kairo"}
                 </button>
               </form>
 
@@ -424,7 +416,7 @@ export function LoginPage() {
               {/* Card Footer */}
               <div className="mt-6 pt-5 border-t border-slate-100 text-center space-y-2">
                 <p className="text-xs text-slate-500">
-                  New to Baton?{" "}
+                  New to Kairo?{" "}
                   <Link
                     to="/signup"
                     className="font-bold text-indigo-600 hover:text-indigo-700 hover:underline transition-all"
@@ -452,7 +444,7 @@ export function LoginPage() {
       {/* BEGIN: PageFooter */}
       <footer className="relative z-20 w-full px-6 lg:px-16 py-6 border-t border-slate-800/60 text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-3">
         <div className="flex items-center gap-2">
-          <span>© 2025 Baton Inc. AI-Powered Project Continuity & Handover Engine.</span>
+          <span>© 2026 Kairo Inc. AI-Powered Project Continuity & Handover Engine.</span>
         </div>
         <div className="flex items-center space-x-6">
           <a className="hover:text-slate-300 transition-colors" href="#privacy">

@@ -33,8 +33,8 @@ test.describe("Judge Walkthrough - 7 Step End-to-End Flow", () => {
     // -----------------------------------------------------------------------
     // Step 1: Open demo project, verify branding and progress bar
     // -----------------------------------------------------------------------
-    await expect(page.locator("aside img[alt='Baton']").first()).toBeVisible();
-    await expect(page.locator("body")).toContainText(/Welcome to Baton|Baton/i);
+    await expect(page.locator("aside img[alt='Kairo']").first()).toBeVisible();
+    await expect(page.locator("body")).toContainText(/Welcome to Kairo|Kairo/i);
 
     // Navigate to Reconstruct / Ledger step
     const reconstructLink = page.getByRole("link", { name: /Claim Ledger|Reconstruct|Ledger/i }).first();

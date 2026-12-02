@@ -45,7 +45,7 @@ const PAGE_CONFIGS: Record<string, PageConfig> = {
     badge: "L1 - L4 Tiered RLS",
     subtitle: "Role-Based and Claim-Level Access Security",
     description:
-      "Baton enforces least-privilege disclosure by construction. Restricted claims are redacted before template generation so unauthorized eyes never see sensitive data.",
+      "Kairo enforces least-privilege disclosure by construction. Restricted claims are redacted before template generation so unauthorized eyes never see sensitive data.",
     icon: (
       <svg className="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
@@ -103,10 +103,10 @@ export const PlaceholderPageLight: React.FC = () => {
   const [auditEntries, setAuditEntries] = useState<Record<string, any>[]>([]);
 
   const config = PAGE_CONFIGS[location.pathname] || {
-    title: "Baton Platform View",
+    title: "Kairo Platform View",
     badge: "Verified Platform",
     subtitle: "Module Under Inspection",
-    description: "This view is wired to the live Baton backend engine.",
+    description: "This view is wired to the live Kairo backend engine.",
     icon: (
       <svg className="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />

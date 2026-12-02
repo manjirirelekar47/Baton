@@ -93,6 +93,6 @@ describe("apiClient connectivity & loopback fallback", () => {
     global.fetch = vi.fn().mockRejectedValue(new TypeError("Failed to fetch"));
 
     await expect(apiClient.get("/health")).rejects.toThrow(ApiError);
-    await expect(apiClient.get("/health")).rejects.toThrow(/Cannot connect to Baton API/);
+    await expect(apiClient.get("/health")).rejects.toThrow(/Cannot connect to Kairo API/);
   });
 });

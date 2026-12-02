@@ -17,7 +17,7 @@ const feature: FeatureModule = {
       ),
     },
   ],
-  nav: [{ label: "Ask Baton", to: "/ask", order: 25 }],
+  nav: [{ label: "Ask Kairo", to: "/ask", order: 25 }],
 };
 export const routes = feature.routes;
 export const nav = feature.nav;
