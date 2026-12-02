@@ -233,7 +233,7 @@ export function DashboardPage() {
       );
     } else {
       setAskAnswer(
-        `Baton Verified Search: Found 24 verified claims and 3 at-risk items across GitHub PRs, Slack #team-payments, and architecture specs for "${askQuery}". No hallucinated unverified answers.`
+        `Kairo Verified Search: Found 24 verified claims and 3 at-risk items across GitHub PRs, Slack #team-payments, and architecture specs for "${askQuery}". No hallucinated unverified answers.`
       );
     }
   }
@@ -246,13 +246,13 @@ export function DashboardPage() {
       verifiedClaims: verifiedCount,
       riskSignals: radarData?.length ?? 4,
       status: isReady ? "Handover Ready" : "Review In Progress",
-      summary: "Verified evidence-backed handover package generated autonomously by Baton.",
+      summary: "Verified evidence-backed handover package generated autonomously by Kairo.",
     };
     const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "baton-handover-report.json";
+    a.download = "kairo-handover-report.json";
     a.click();
     URL.revokeObjectURL(url);
     showToast("Executive handover report exported successfully!");
@@ -488,7 +488,7 @@ export function DashboardPage() {
               ✨
             </div>
             <div>
-              <h4 className="text-sm font-bold tracking-tight">Baton is ready for your next handover.</h4>
+              <h4 className="text-sm font-bold tracking-tight">Kairo is ready for your next handover.</h4>
               <p className="text-xs text-indigo-200 mt-0.5">Ask anything or explore verified insights across GitHub, Docs, and Slack.</p>
             </div>
           </div>
@@ -497,7 +497,7 @@ export function DashboardPage() {
               onClick={() => setShowAskModal(true)}
               className="px-4 py-2 bg-white text-indigo-900 hover:bg-indigo-50 font-bold text-xs rounded-xl shadow-sm transition flex items-center gap-1.5 shrink-0 cursor-pointer"
             >
-              <span>Ask Baton</span>
+              <span>Ask Kairo</span>
               <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path d="M14 5l7 7m0 0l-7 7m7-7H3" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
               </svg>
@@ -977,14 +977,14 @@ export function DashboardPage() {
         </div>
       </section>
 
-      {/* Ask Baton Modal */}
+      {/* Ask Kairo Modal */}
       {showAskModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
           <div className="w-full max-w-xl bg-white rounded-3xl p-6 shadow-2xl border border-slate-100 space-y-4">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div className="flex items-center gap-2">
                 <span className="text-xl">✨</span>
-                <h3 className="text-base font-bold text-slate-900">Ask Baton Assistant</h3>
+                <h3 className="text-base font-bold text-slate-900">Ask Kairo Assistant</h3>
               </div>
               <button
                 onClick={() => {
@@ -1038,7 +1038,7 @@ export function DashboardPage() {
 
             {askAnswer && (
               <div className="p-4 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-slate-800 leading-relaxed">
-                <p className="font-bold text-indigo-900 mb-1">Baton Verified Answer:</p>
+                <p className="font-bold text-indigo-900 mb-1">Kairo Verified Answer:</p>
                 <p>{askAnswer}</p>
               </div>
             )}

@@ -713,7 +713,7 @@ export function SourcesPage() {
                 </p>
                 <p className="text-[11px] leading-relaxed text-slate-500 dark:text-gray-400">
                   You will authorize with {connectProvider === "github" ? "GitHub" : "Atlassian"} on their official sign-in screen.
-                  Baton exchanges auth codes on the backend only, encrypts tokens at rest, and never reveals secrets to the browser.
+                  Kairo exchanges auth codes on the backend only, encrypts tokens at rest, and never reveals secrets to the browser.
                 </p>
               </div>
 
@@ -816,7 +816,7 @@ export function SourcesPage() {
         <form onSubmit={handleCapture} className="space-y-4 rounded-2xl border border-purple-200 dark:border-purple-500/20 bg-purple-50/50 dark:bg-purple-950/10 p-4 sm:p-6 shadow-sm">
           <div>
             <h2 className="text-lg font-bold text-gray-900 dark:text-white">Capture a decision or handover note</h2>
-            <p className="mt-1 text-xs text-slate-600 dark:text-gray-400">Notes are redacted, split into evidence chunks, and included in Baton’s normal source and verification workflow.</p>
+            <p className="mt-1 text-xs text-slate-600 dark:text-gray-400">Notes are redacted, split into evidence chunks, and included in Kairo’s normal source and verification workflow.</p>
           </div>
           <div className="space-y-1.5">
             <label htmlFor="capture-title" className="block text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-gray-300">Title</label>

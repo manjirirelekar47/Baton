@@ -115,7 +115,7 @@ export const SettingsPageLight: React.FC = () => {
             System Parameters & Fast API Telemetry
           </h2>
           <span className="text-xs text-slate-500 font-mono">
-            Baton Engine v1.0
+            Kairo Engine v1.0
           </span>
         </div>
 

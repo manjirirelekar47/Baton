@@ -123,7 +123,7 @@ export const SettingsPageDark: React.FC = () => {
             System Parameters & Fast API Telemetry
           </h2>
           <span className="text-xs text-slate-400 font-mono">
-            Baton Engine v1.0
+            Kairo Engine v1.0
           </span>
         </div>
 

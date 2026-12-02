@@ -136,20 +136,20 @@ export const DashboardLayoutDark: React.FC<DashboardLayoutDarkProps> = ({
   // Dynamic Document Title based on active page route
   useEffect(() => {
     const titleMap: Record<string, string> = {
-      "/": "Dashboard | Baton",
-      "/dashboard": "Dashboard | Baton",
-      "/sources": "Sources | Baton",
-      "/ledger": "Claim Ledger | Baton",
-      "/graph": "Knowledge Graph | Baton",
-      "/risk": "Risk Radar | Baton",
-      "/review": "Review Queue | Baton",
-      "/handover": "Handover | Baton",
-      "/access": "Access Control | Baton",
-      "/audit": "Audit Logs | Baton",
-      "/settings": "Settings | Baton",
-      "/ask": "Ask Baton | Baton",
+      "/": "Dashboard | Kairo",
+      "/dashboard": "Dashboard | Kairo",
+      "/sources": "Sources | Kairo",
+      "/ledger": "Claim Ledger | Kairo",
+      "/graph": "Knowledge Graph | Kairo",
+      "/risk": "Risk Radar | Kairo",
+      "/review": "Review Queue | Kairo",
+      "/handover": "Handover | Kairo",
+      "/access": "Access Control | Kairo",
+      "/audit": "Audit Logs | Kairo",
+      "/settings": "Settings | Kairo",
+      "/ask": "Ask Kairo | Kairo",
     };
-    document.title = titleMap[location.pathname] || "Baton";
+    document.title = titleMap[location.pathname] || "Kairo";
   }, [location.pathname]);
 
   const isMac = typeof navigator !== "undefined" && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform || navigator.userAgent);
@@ -245,11 +245,11 @@ export const DashboardLayoutDark: React.FC<DashboardLayoutDarkProps> = ({
               to="/dashboard"
               onClick={() => setMobileMenuOpen(false)}
               className="flex items-center gap-3 px-3 py-3 focus:outline-none transition-all duration-200"
-              aria-label="Baton Dashboard"
+              aria-label="Kairo Dashboard"
             >
               <OptimizedImage
-                src="/assets/baton-logo.png"
-                alt="Baton"
+                src="/assets/kairo-icon.png"
+                alt="Kairo"
                 width={36}
                 height={36}
                 priority
@@ -257,7 +257,7 @@ export const DashboardLayoutDark: React.FC<DashboardLayoutDarkProps> = ({
               />
               {showLabels && (
                 <span className="text-2xl font-extrabold text-indigo-950 dark:text-white tracking-tight whitespace-nowrap">
-                  Baton
+                  Kairo
                 </span>
               )}
             </Link>

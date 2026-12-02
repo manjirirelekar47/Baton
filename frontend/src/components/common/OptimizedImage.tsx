@@ -44,7 +44,7 @@ export const OptimizedImage: React.FC<OptimizedImageProps> = ({
         <source srcSet={computedWebpSrc} type="image/webp" />
       )}
       <img
-        src={hasError ? "/logo.png" : src}
+        src={hasError ? "/kairo-icon.png" : src}
         alt={alt}
         width={width}
         height={height}

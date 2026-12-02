@@ -1,15 +1,15 @@
 /**
  * SignUp.tsx / AuthPage.tsx
- * Unified Authentication Page for Baton (Handover Engine):
+ * Unified Authentication Page for Kairo (Handover Engine):
  * Seamlessly handles both Registration and Login with a single toggle state.
  * 
  * Features:
  * - Dynamic mode switching: `isLogin` (false = Sign Up, true = Login).
  * - Animated form transitions: "Your Name" and "Repeat Password" smoothly appear/disappear.
- * - Dynamic headers and CTA buttons: "Welcome Back" / "Sign In to Baton →" vs "Create Your Account" / "Get Started with Baton →".
+ * - Dynamic headers and CTA buttons: "Welcome Back" / "Sign In to Kairo →" vs "Create Your Account" / "Get Started with Kairo →".
  * - Text-button mode switcher in top-nav and card footer with instant state toggle.
  * - Left-hand Dark Hero Card: 100% preserved with Kinetic Particles, 3D Knowledge Orbit, sliding satellites, and value proposition badges.
- * - Brand Logo in top-left corner: `<img src="/assets/baton-logo.png" className="w-9 h-9 object-contain" />`.
+ * - Brand Logo in top-left corner: `<img src="/assets/kairo-icon.png" className="w-9 h-9 object-contain" />`.
  * - 1-Click Demo Mode button for instant exploratory access.
  */
 
@@ -215,7 +215,7 @@ function KnowledgeOrbit() {
         </div>
       </motion.div>
 
-      {/* Central Containment: Baton Circular Badge */}
+      {/* Central Containment: Kairo Circular Badge */}
       <motion.div
         className="relative z-10 w-28 h-28 sm:w-36 sm:h-36 rounded-full flex items-center justify-center"
         animate={{
@@ -237,10 +237,10 @@ function KnowledgeOrbit() {
           {/* Specular curved glint */}
           <div className="absolute top-2 left-4 w-12 h-6 rounded-full bg-white/40 blur-xs rotate-[-25deg] pointer-events-none" />
 
-          {/* Baton Logo Asset */}
+          {/* Kairo Logo Asset */}
           <OptimizedImage
-            src="/assets/baton-logo.png"
-            alt="Baton Knowledge Emblem"
+            src="/assets/kairo-icon.png"
+            alt="Kairo"
             width={96}
             height={96}
             priority
@@ -450,7 +450,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
       return;
     } catch (cause) {
       completingLogin.current = false;
-      setError(cause instanceof Error ? cause.message : "Signed in, but Baton could not open your workspace.");
+      setError(cause instanceof Error ? cause.message : "Signed in, but Kairo could not open your workspace.");
     } finally {
       completingLogin.current = false;
       setSubmitting(false);
@@ -585,7 +585,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
     }
     if (!isLogin && !isRecovery) {
       if (!agreeTerms) {
-        setError("Please accept Baton's terms and privacy policy to continue.");
+        setError("Please accept Kairo's terms and privacy policy to continue.");
         return;
       }
     }
@@ -597,7 +597,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
         if (updateError) throw updateError;
         recoveryMode.current = false;
         setIsRecovery(false);
-        setNotice("Password updated. Opening your Baton workspace…");
+        setNotice("Password updated. Opening your Kairo workspace…");
         await completeAuthenticatedLogin();
       } else if (isForgotPassword) {
         const { error: resetError } = await supabase.auth.resetPasswordForEmail(email, {
@@ -741,18 +741,18 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
       }`}
     >
       {/* ===================================================================
-          Top Navigation Bar (Baton Logo + Mode Toggle + Demo Mode + Theme Toggle)
+          Top Navigation Bar (Kairo Logo + Mode Toggle + Demo Mode + Theme Toggle)
          =================================================================== */}
       <header className="relative z-30 w-full px-6 lg:px-14 py-6 flex items-center justify-between">
-        {/* Left Corner Logo: Baton custom emblem + Brand Typography */}
+        {/* Left Corner Logo: Kairo custom emblem + Brand Typography */}
         <Link
           to="/"
           className="flex items-center gap-3.5 group focus:outline-none"
-          aria-label="Baton Home"
+          aria-label="Kairo Home"
         >
           <OptimizedImage
-            src="/assets/baton-logo.png"
-            alt="Baton Logo"
+            src="/assets/kairo-icon.png"
+            alt="Kairo"
             width={36}
             height={36}
             priority
@@ -764,7 +764,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
                 isDark ? "text-white" : "text-slate-900"
               }`}
             >
-              Baton
+              Kairo
             </span>
             <span className="text-[10px] font-semibold text-purple-500 tracking-wider uppercase -mt-1">
               Handover Engine
@@ -869,7 +869,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
                   </span>
                 </h1>
                 <p className="text-slate-300 text-sm sm:text-base max-w-xl font-normal leading-relaxed">
-                  Baton extracts, links, and cryptographically proves continuity across Jira,
+                  Kairo extracts, links, and cryptographically proves continuity across Jira,
                   GitHub, Slack, and design decisions before talent shifts.
                 </p>
               </div>
@@ -1274,7 +1274,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
                       htmlFor="agree-terms"
                       className="ml-2.5 text-xs text-slate-500 dark:text-slate-400 leading-normal select-none cursor-pointer"
                     >
-                      I agree to Baton&apos;s{" "}
+                      I agree to Kairo&apos;s{" "}
                       <a href="#terms" className="text-indigo-500 hover:underline">
                         Terms of Service
                       </a>{" "}
@@ -1310,7 +1310,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
                   <span>
                     {submitting
                       ? isRecovery ? "Updating password…" : isForgotPassword ? "Sending reset link…" : isLogin ? "Signing in…" : "Creating account…"
-                      : isRecovery ? "Update Password →" : isForgotPassword ? "Send Reset Link →" : isLogin ? "Sign In to Baton →" : "Create Account →"}
+                      : isRecovery ? "Update Password →" : isForgotPassword ? "Send Reset Link →" : isLogin ? "Sign In to Kairo →" : "Create Account →"}
                   </span>
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </motion.button>
@@ -1479,7 +1479,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
             <div>
               <h2 className="text-xl font-bold tracking-tight">Set Up Your First Project</h2>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                Welcome, {pendingProjectOnboarding.name}! To get started with Baton, create your own project or join an existing team:
+                Welcome, {pendingProjectOnboarding.name}! To get started with Kairo, create your own project or join an existing team:
               </p>
             </div>
 
@@ -1662,7 +1662,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
                   disabled={submitting}
                   className="w-full py-3 px-4 rounded-xl font-bold text-sm text-white shadow-lg shadow-purple-600/30 bg-purple-600 hover:bg-purple-500 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
                 >
-                  <span>{submitting ? "Setting Up Project…" : onboardingMode === "create" ? "Create Project & Enter Baton →" : "Join Project & Enter Baton →"}</span>
+                  <span>{submitting ? "Setting Up Project…" : onboardingMode === "create" ? "Create Project & Enter Kairo →" : "Join Project & Enter Kairo →"}</span>
                 </button>
               </div>
             )}
@@ -1681,7 +1681,7 @@ export function SignUp({ initialIsLogin }: SignUpProps = {}) {
         }`}
       >
         <div className="flex items-center gap-2">
-          <span>© 2026 Baton Inc. AI-Powered Project Continuity &amp; Handover Engine.</span>
+          <span>© 2026 Kairo Inc. AI-Powered Project Continuity &amp; Handover Engine.</span>
         </div>
         <div className="flex items-center space-x-6">
           <a className="hover:text-indigo-500 transition-colors" href="#privacy">

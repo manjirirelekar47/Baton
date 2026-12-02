@@ -83,7 +83,7 @@ export async function api<T>(path: string, init: { method?: string; body?: unkno
       }
     }
   } catch {
-    throw new ApiError(0, "Cannot reach the Baton API. If it was idle it may still be waking up: wait a few seconds and try again.");
+    throw new ApiError(0, "Cannot reach the Kairo API. If it was idle it may still be waking up: wait a few seconds and try again.");
   }
   if (!response.ok) {
     let detail = response.statusText;

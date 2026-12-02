@@ -4,7 +4,7 @@ import { Compass } from "lucide-react";
 
 export const NotFoundPage: React.FC = () => {
   useEffect(() => {
-    document.title = "Page Not Found | Baton";
+    document.title = "Page Not Found | Kairo";
   }, []);
 
   return (
